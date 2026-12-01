@@ -1,0 +1,6 @@
+{
+  "name": "CipherTwo",
+  "description": "End-to-end encrypted private two-person chat and voice note messenger.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

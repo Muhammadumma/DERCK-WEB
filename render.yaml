@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: ciphertwo-private-chat
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22
+      - key: SESSION_SECRET
+        generateValue: true
+      # Optional: Attach a Render Persistent Disk mounted at /var/data (paid plans)
+      # and uncomment DATA_DIR below to keep permanent chat rooms across deploys.
+      # - key: DATA_DIR
+      #   value: /var/data
